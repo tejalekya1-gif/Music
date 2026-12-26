@@ -1,0 +1,16 @@
+{
+  "1.2.3": {
+    "title": "Book 1, Chapter 2, Shloka 3",
+    "url": "https://raw.githubusercontent.com/tejalekya1-gif/Music/main/SaayamSandhya.mpeg",
+    "cacheFile": "SaayamSandhya.mpeg",
+    "startMs": 600000,
+    "endMs": 645000
+  },
+  "1.2.4": {
+    "title": "Book 1, Chapter 2, Shloka 4",
+    "url": "https://example.com/audio/b1_c2.mp3",
+    "cacheFile": "b1_c2.mp3",
+    "startMs": 15000,
+    "endMs": 30000
+  }
+}
