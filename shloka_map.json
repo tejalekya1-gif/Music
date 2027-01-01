@@ -4,335 +4,335 @@
       "id": "4",
       "title": "BhagavadGita"
     },
-	  {
+	{
       "id": "1",
       "title": "SaayamSandhya"
-	  }
+	}
   ],
   "1.2.3":
   {
-	"title": "SaayamSandhya, Varunopasthanam, Shloka 1",
+	"title": "SaayamSandhya, Varunpasthanam, Shloka 1",
     "url": "https://raw.githubusercontent.com/tejalekya1-gif/Music/main/SaayamSandhya.mpeg",
     "cacheFile": "SaayamSandhya.mpeg",
-    "startMs": 600000,
-    "endMs": 645000
+    "startMs": 0,
+    "endMs": 16632
   },
-  "4.4.1": {
+  "4.1.1": {
     "title": "BhagavadGita, Chapter 1, Shloka 1",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_4.mp3",
     "cacheFile": "audio_1_4.mp3",
     "startMs": 0,
     "endMs": 16632
   },
-  "4.4.2": {
+  "4.1.2": {
     "title": "BhagavadGita, Chapter 1, Shloka 2",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_2.mp3",
     "cacheFile": "audio_1_2.mp3",
     "startMs": 0,
     "endMs": 16488
   },
-  "4.4.3": {
+  "4.1.3": {
     "title": "BhagavadGita, Chapter 1, Shloka 3",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_3.mp3",
     "cacheFile": "audio_1_3.mp3",
     "startMs": 0,
     "endMs": 14280
   },
-  "4.4.4": {
+  "4.1.4": {
     "title": "BhagavadGita, Chapter 1, Shloka 4",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_4.mp3",
     "cacheFile": "audio_1_4.mp3",
     "startMs": 0,
     "endMs": 13536
   },
-  "4.4.5": {
+  "4.1.5": {
     "title": "BhagavadGita, Chapter 1, Shloka 5",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_5.mp3",
     "cacheFile": "audio_1_5.mp3",
     "startMs": 0,
     "endMs": 13752
   },
-  "4.4.6": {
+  "4.1.6": {
     "title": "BhagavadGita, Chapter 1, Shloka 6",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_6.mp3",
     "cacheFile": "audio_1_6.mp3",
     "startMs": 0,
     "endMs": 14064
   },
-  "4.4.7": {
+  "4.1.7": {
     "title": "BhagavadGita, Chapter 1, Shloka 7",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_7.mp3",
     "cacheFile": "audio_1_7.mp3",
     "startMs": 0,
     "endMs": 13416
   },
-  "4.4.8": {
+  "4.1.8": {
     "title": "BhagavadGita, Chapter 1, Shloka 8",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_8.mp3",
     "cacheFile": "audio_1_8.mp3",
     "startMs": 0,
     "endMs": 12600
   },
-  "4.4.9": {
+  "4.1.9": {
     "title": "BhagavadGita, Chapter 1, Shloka 9",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_9.mp3",
     "cacheFile": "audio_1_9.mp3",
     "startMs": 0,
     "endMs": 13368
   },
-  "4.4.10": {
+  "4.1.10": {
     "title": "BhagavadGita, Chapter 1, Shloka 10",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_10.mp3",
     "cacheFile": "audio_1_10.mp3",
     "startMs": 0,
     "endMs": 12888
   },
-  "4.4.11": {
+  "4.1.11": {
     "title": "BhagavadGita, Chapter 1, Shloka 11",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_14.mp3",
     "cacheFile": "audio_1_14.mp3",
     "startMs": 0,
     "endMs": 12192
   },
-  "4.4.12": {
+  "4.1.12": {
     "title": "BhagavadGita, Chapter 1, Shloka 12",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_12.mp3",
     "cacheFile": "audio_1_12.mp3",
     "startMs": 0,
     "endMs": 12552
   },
-  "4.4.13": {
+  "4.1.13": {
     "title": "BhagavadGita, Chapter 1, Shloka 13",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_13.mp3",
     "cacheFile": "audio_1_13.mp3",
     "startMs": 0,
     "endMs": 12192
   },
-  "4.4.14": {
+  "4.1.14": {
     "title": "BhagavadGita, Chapter 1, Shloka 14",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_14.mp3",
     "cacheFile": "audio_1_14.mp3",
     "startMs": 0,
     "endMs": 12504
   },
-  "4.4.15": {
+  "4.1.15": {
     "title": "BhagavadGita, Chapter 1, Shloka 15",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_15.mp3",
     "cacheFile": "audio_1_15.mp3",
     "startMs": 0,
     "endMs": 12648
   },
-  "4.4.16": {
+  "4.1.16": {
     "title": "BhagavadGita, Chapter 1, Shloka 16",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_16.mp3",
     "cacheFile": "audio_1_16.mp3",
     "startMs": 0,
     "endMs": 10824
   },
-  "4.4.17": {
+  "4.1.17": {
     "title": "BhagavadGita, Chapter 1, Shloka 17",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_17.mp3",
     "cacheFile": "audio_1_17.mp3",
     "startMs": 0,
     "endMs": 12744
   },
-  "4.4.18": {
+  "4.1.18": {
     "title": "BhagavadGita, Chapter 1, Shloka 18",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_18.mp3",
     "cacheFile": "audio_1_18.mp3",
     "startMs": 0,
     "endMs": 12744
   },
-  "4.4.19": {
+  "4.1.19": {
     "title": "BhagavadGita, Chapter 1, Shloka 19",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_19.mp3",
     "cacheFile": "audio_1_19.mp3",
     "startMs": 0,
     "endMs": 12384
   },
-  "4.4.20": {
+  "4..20": {
     "title": "BhagavadGita, Chapter 1, Shloka 20",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_20.mp3",
     "cacheFile": "audio_1_20.mp3",
     "startMs": 0,
     "endMs": 12552
   },
-  "4.4.21": {
+  "4.1.21": {
     "title": "BhagavadGita, Chapter 1, Shloka 21",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_24.mp3",
     "cacheFile": "audio_1_24.mp3",
     "startMs": 0,
     "endMs": 14784
   },
-  "4.4.22": {
+  "4.1.22": {
     "title": "BhagavadGita, Chapter 1, Shloka 22",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_22.mp3",
     "cacheFile": "audio_1_22.mp3",
     "startMs": 0,
     "endMs": 12936
   },
-  "4.4.23": {
+  "4.1.23": {
     "title": "BhagavadGita, Chapter 1, Shloka 23",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_23.mp3",
     "cacheFile": "audio_1_23.mp3",
     "startMs": 0,
     "endMs": 13752
   },
-  "4.4.24": {
+  "4.1.24": {
     "title": "BhagavadGita, Chapter 1, Shloka 24",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_24.mp3",
     "cacheFile": "audio_1_24.mp3",
     "startMs": 0,
     "endMs": 15096
   },
-  "4.4.25": {
+  "4.1.25": {
     "title": "BhagavadGita, Chapter 1, Shloka 25",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_25.mp3",
     "cacheFile": "audio_1_25.mp3",
     "startMs": 0,
     "endMs": 12960
   },
-  "4.4.26": {
+  "4.1.26": {
     "title": "BhagavadGita, Chapter 1, Shloka 26",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_26.mp3",
     "cacheFile": "audio_1_26.mp3",
     "startMs": 0,
     "endMs": 14712
   },
-  "4.4.27": {
+  "4.1.27": {
     "title": "BhagavadGita, Chapter 1, Shloka 27",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_27.mp3",
     "cacheFile": "audio_1_27.mp3",
     "startMs": 0,
     "endMs": 13104
   },
-  "4.4.28": {
+  "4.1.28": {
     "title": "BhagavadGita, Chapter 1, Shloka 28",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_28.mp3",
     "cacheFile": "audio_1_28.mp3",
     "startMs": 0,
     "endMs": 14448
   },
-  "4.4.29": {
+  "4.1.29": {
     "title": "BhagavadGita, Chapter 1, Shloka 29",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_29.mp3",
     "cacheFile": "audio_1_29.mp3",
     "startMs": 0,
     "endMs": 12024
   },
-  "4.4.30": {
+  "4.1.30": {
     "title": "BhagavadGita, Chapter 1, Shloka 30",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_30.mp3",
     "cacheFile": "audio_1_30.mp3",
     "startMs": 0,
     "endMs": 12720
   },
-  "4.4.31": {
+  "4.1.31": {
     "title": "BhagavadGita, Chapter 1, Shloka 31",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_34.mp3",
     "cacheFile": "audio_1_34.mp3",
     "startMs": 0,
     "endMs": 11784
   },
-  "4.4.32": {
+  "4.1.32": {
     "title": "BhagavadGita, Chapter 1, Shloka 32",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_32.mp3",
     "cacheFile": "audio_1_32.mp3",
     "startMs": 0,
     "endMs": 13392
   },
-  "4.4.33": {
+  "4.1.33": {
     "title": "BhagavadGita, Chapter 1, Shloka 33",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_33.mp3",
     "cacheFile": "audio_1_33.mp3",
     "startMs": 0,
     "endMs": 13224
   },
-  "4.4.34": {
+  "4.1.34": {
     "title": "BhagavadGita, Chapter 1, Shloka 34",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_34.mp3",
     "cacheFile": "audio_1_34.mp3",
     "startMs": 0,
     "endMs": 13896
   },
-  "4.4.35": {
+  "4.1.35": {
     "title": "BhagavadGita, Chapter 1, Shloka 35",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_35.mp3",
     "cacheFile": "audio_1_35.mp3",
     "startMs": 0,
     "endMs": 12048
   },
-  "4.4.36": {
+  "4.1.36": {
     "title": "BhagavadGita, Chapter 1, Shloka 36",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_36.mp3",
     "cacheFile": "audio_1_36.mp3",
     "startMs": 0,
     "endMs": 14064
   },
-  "4.4.37": {
+  "4.1.37": {
     "title": "BhagavadGita, Chapter 1, Shloka 37",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_37.mp3",
     "cacheFile": "audio_1_37.mp3",
     "startMs": 0,
     "endMs": 12816
   },
-  "4.4.38": {
+  "4.1.38": {
     "title": "BhagavadGita, Chapter 1, Shloka 38",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_38.mp3",
     "cacheFile": "audio_1_38.mp3",
     "startMs": 0,
     "endMs": 12000
   },
-  "4.4.39": {
+  "4.1.39": {
     "title": "BhagavadGita, Chapter 1, Shloka 39",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_39.mp3",
     "cacheFile": "audio_1_39.mp3",
     "startMs": 0,
     "endMs": 12048
   },
-  "4.4.40": {
+  "4.1.40": {
     "title": "BhagavadGita, Chapter 1, Shloka 40",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_40.mp3",
     "cacheFile": "audio_1_40.mp3",
     "startMs": 0,
     "endMs": 12024
   },
-  "4.4.41": {
+  "4.1.41": {
     "title": "BhagavadGita, Chapter 1, Shloka 41",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_44.mp3",
     "cacheFile": "audio_1_44.mp3",
     "startMs": 0,
     "endMs": 12120
   },
-  "4.4.42": {
+  "4.1.42": {
     "title": "BhagavadGita, Chapter 1, Shloka 42",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_42.mp3",
     "cacheFile": "audio_1_42.mp3",
     "startMs": 0,
     "endMs": 12120
   },
-  "4.4.43": {
+  "4.1.43": {
     "title": "BhagavadGita, Chapter 1, Shloka 43",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_43.mp3",
     "cacheFile": "audio_1_43.mp3",
     "startMs": 0,
     "endMs": 13752
   },
-  "4.4.44": {
+  "4.1.44": {
     "title": "BhagavadGita, Chapter 1, Shloka 44",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_44.mp3",
     "cacheFile": "audio_1_44.mp3",
     "startMs": 0,
     "endMs": 11736
   },
-  "4.4.45": {
+  "4.1.45": {
     "title": "BhagavadGita, Chapter 1, Shloka 45",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_45.mp3",
     "cacheFile": "audio_1_45.mp3",
     "startMs": 0,
     "endMs": 12048
   },
-  "4.4.46": {
+  "4.1.46": {
     "title": "BhagavadGita, Chapter 1, Shloka 46",
     "url": "https://raw.githubusercontent.com/kolluruharshavardhanhindu-cyber/BhagavadGita/main/GitaAudio/audio_1_46.mp3",
     "cacheFile": "audio_1_46.mp3",
